@@ -1,4 +1,4 @@
-# Releases
+# Releases history
 
 ## Version 3.x (2022)
 Dropped support for java 8, will need at least java 11.
