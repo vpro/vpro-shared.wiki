@@ -1,5 +1,8 @@
 # Releases history
 
+## Version 3.1 (2023)
+Started to make some package changes so modules don't share packages any more. This is not entirely backwards compatible. This will make it easier to introduce proper module-info.java's.
+
 ## Version 3.x (2022)
 Dropped support for java 8, will need at least java 11.
 
